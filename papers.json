@@ -1,0 +1,973 @@
+{
+    "2024": {
+        "science": {
+            "combined maths": {
+                "marking_scheme": "https://pastpapers.wiki/download/32461/2024-marking/87556/2024-al-combined-maths-marking-scheme.pdf"
+            },
+            "chemistry": {
+                "marking_scheme": "https://pastpapers.wiki/download/32461/2024-marking/87549/2024-al-chemistry-marking-scheme.pdf",
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/90104/2024-chemistry-al-full.pdf"
+            },
+            "physics": {
+                "marking_scheme": "https://pastpapers.wiki/download/27227/2023-2024-a-l/94730/2024-al-physics-marking-scheme-pastpapers-wiki.pdf",
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/89356/2024-al-physics-paper-sinhala-medium-2.pdf"
+            },
+            "agricultural science": {
+                "marking_scheme": "https://pastpapers.wiki/download/32461/2024-marking/87473/2024-al-agricultural-science-marking-scheme.pdf",
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/84933/2024-al-agricultural-science-paper-sinhala-medium.pdf"
+            },
+            "biology": {
+                "marking_scheme": "https://pastpapers.wiki/download/32461/2024-marking/87541/2024-al-biology-marking-scheme.pdf",
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/88659/2024-al-biology-paper-sinhala-medium-2.pdf"
+            }
+        },
+        "commerce": {
+            "business studies": {
+                "marking_scheme": "https://pastpapers.wiki/download/32461/2024-marking/87480/2024-al-business-studies-marking-scheme.pdf"
+            },
+            "accounting": {
+                "marking_scheme": "https://pastpapers.wiki/download/32461/2024-marking/87498/2024-al-accounting-marking-scheme.pdf",
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/90069/g-c-e-al-examination-2024-accounting-part1part2-papers3.pdf"
+            },
+            "economics": {
+                "marking_scheme": "https://pastpapers.wiki/download/32461/2024-marking/87507/2024-al-economics-marking-scheme.pdf",
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/84987/2024-al-home-economics-paper-sinhala-medium.pdf"
+            }
+        },
+        "art": {
+            "political science": {
+                "marking_scheme": "https://pastpapers.wiki/download/32461/2024-marking/87530/2024-al-political-science-marking-scheme.pdf"
+            },
+            "geography": {
+                "marking_scheme": "https://pastpapers.wiki/download/32461/2024-marking/87514/2024-al-geography-marking-scheme.pdf"
+            },
+            "logic": {
+                "marking_scheme": "https://pastpapers.wiki/download/31381/2024-a-l/88371/2024-al-logic-marking-scheme.pdf"
+            },
+            "history of sri lanka": {
+                "marking_scheme": "https://pastpapers.wiki/download/31381/2024-a-l/89413/2024-al-history-of-sri-lanka-marking-scheme.pdf"
+            },
+            "history of india": {
+                "marking_scheme": "https://pastpapers.wiki/download/31381/2024-a-l/89405/2024-al-history-of-india-marking-scheme.pdf"
+            },
+            "history of europe": {
+                "marking_scheme": "https://pastpapers.wiki/download/31381/2024-a-l/89398/2024-al-history-of-europe-marking-scheme.pdf"
+            },
+            "buddhist civilization": {
+                "marking_scheme": "https://pastpapers.wiki/download/32461/2024-marking/96307/2024-al-buddhist-civilization-past-paper-marking-sinhala-medium-past-papers-wiki.pdf",
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/84943/2024-al-buddhist-civilization-paper-sinhala-medium.pdf"
+            },
+            "oriental music": {
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/85037/2024-al-oriental-music-paper-sinhala-medium.pdf"
+            },
+            "drama": {
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/84958/2024-al-drama-paper-sinhala-medium.pdf"
+            }
+        },
+        "technology": {
+            "et": {
+                "marking_scheme": "https://pastpapers.wiki/download/31381/2024-a-l/92903/2024-et-marking-2.pdf",
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/92907/2024-et-past-paper.pdf"
+            },
+            "sft": {
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/84999/2024-al-sft-paper-sinhala-medium.pdf"
+            },
+            "ict": {
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/90098/ict-sinhala-2024-full.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "marking_scheme": "https://pastpapers.wiki/download/31381/2024-a-l/88328/2024-al-sinhala-marking-scheme.pdf",
+                "past": "https://pastpapers.wiki/download/30989/2024-a-l/87265/2024-al-git-past-paper-sinhala-medium.pdf"
+            },
+            "english": {
+                "marking_scheme": "https://pastpapers.wiki/download/32461/2024-marking/96420/2024-al-general-english-past-paper-marking-past-papers-wiki.pdf",
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/85118/2024-al-english-paper-2.pdf"
+            },
+            "korean": {
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/85060/2024-al-korean-paper.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/31381/2024-a-l/88349/2024-al-korean-marking-scheme.pdf"
+            },
+            "french": {
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/96385/2024-al-french-past-paper-past-papers-wiki.pdf"
+            },
+            "tamil": {
+                "past": "https://pastpapers.wiki/download/30989/2024-a-l/87363/2024-al-tamil-past-paper.pdf"
+            }
+        }
+    },
+    "2023": {
+        "language": {
+            "sinhala": {
+                "marking_scheme": "https://pastpapers.wiki/download/23693/20222023-o-l/72867/20232024-al-history-of-sri-lanka-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/86719/al-git-sinhala-medium-2023.pdf"
+            },
+            "english": {
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/70973/20232024-al-english-paper.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/27227/2023-2024-a-l/84689/20232024-al-general-english-marking-scheme-2.pdf"
+            },
+            "japanese": {
+                "past": "https://pastpapers.wiki/download/30989/2024-a-l/83873/20232024-al-japanese-paper.pdf"
+            },
+            "korean": {
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/83239/20232024-al-korean-paper.pdf"
+            },
+            "french": {
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/84419/20232024-al-french-paper.pdf"
+            },
+            "tamil": {
+                "marking_scheme": "https://pastpapers.wiki/download/27430/20232024-al-marking/84413/20232024-al-tamil-marking-scheme.pdf"
+            }
+        },
+        "science": {
+            "biology": {
+                "marking_scheme": "https://pastpapers.wiki/download/27430/20232024-al-marking/71284/20232024-al-biology-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/31381/2024-a-l/93749/20232024-al-biology-past-paper-sinhala-medium.pdf"
+            },
+            "combined maths": {
+                "marking_scheme": "https://pastpapers.wiki/download/7820/gce-a-l/75324/20232024-al-combined-maths-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/70954/20232024-al-combined-maths-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "marking_scheme": "https://pastpapers.wiki/download/27430/20232024-al-marking/71303/20232024-al-chemistry-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/70939/20232024-al-chemistry-paper-sinhala-medium.pdf"
+            },
+            "agricultural science": {
+                "marking_scheme": "https://pastpapers.wiki/download/27227/2023-2024-a-l/83233/20232024-al-agricultural-science-marking-scheme-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/71008/20232024-al-physics-paper-sinhala-medium.pdf"
+            }
+        },
+        "commerce": {
+            "economics": {
+                "marking_scheme": "https://pastpapers.wiki/download/27429/20232024-a-l-marking/80943/20232024-al-home-economics-marking-scheme-sinhala-medium-2.pdf",
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/70983/20232024-al-home-economics-paper-sinhala-medium.pdf"
+            },
+            "business studies": {
+                "marking_scheme": "https://pastpapers.wiki/download/27430/20232024-al-marking/71263/20232024-al-business-studies-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/71343/20232024-a-l-business-studies-paper-sinhala-medium.pdf"
+            },
+            "accounting": {
+                "marking_scheme": "https://pastpapers.wiki/download/27430/20232024-al-marking/71256/20232024-al-accounting-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/70913/20232024-al-accounting-paper-sinhala-medium.pdf"
+            }
+        },
+        "technology": {
+            "sft": {
+                "marking_scheme": "https://pastpapers.wiki/download/27430/20232024-al-marking/72519/20232024-al-sft-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/71017/20232024-al-sft-paper-sinhala-medium.pdf"
+            },
+            "et": {
+                "marking_scheme": "https://pastpapers.wiki/download/27430/20232024-al-marking/72512/20232024-al-et-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/70979/20232024-al-et-paper-sinhala-medium.pdf"
+            },
+            "ict": {
+                "marking_scheme": "https://pastpapers.wiki/download/27430/20232024-al-marking/72518/20232024-al-ict-marking-scheme-sinhala-medium-2.pdf",
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/70988/20232024-al-ict-paper-sinhala-medium.pdf"
+            }
+        },
+        "art": {
+            "drama": {
+                "marking_scheme": "https://pastpapers.wiki/download/27430/20232024-al-marking/83263/20232024-al-drama-marking-scheme-sinhala-medium.pdf"
+            },
+            "oriental music": {
+                "marking_scheme": "https://pastpapers.wiki/download/27430/20232024-al-marking/84375/20232024-al-oriental-music-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/84436/20232024-al-oriental-music-paper-sinhala-medium.pdf"
+            },
+            "dancing": {
+                "marking_scheme": "https://pastpapers.wiki/download/27429/20232024-a-l-marking/83833/20232024-al-dancing-marking-scheme-sinhala-medium.pdf"
+            },
+            "buddhist civilization": {
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/70927/20232024-al-buddhist-civilization-paper-sinhala-medium.pdf"
+            },
+            "art": {
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/88633/20232024-al-art-paper-sinhala-medium-3.pdf"
+            }
+        }
+    },
+    "2022": {
+        "commerce": {
+            "economics": {
+                "marking_scheme": "https://pastpapers.wiki/download/24091/2022-a-l-marking-scheme/61339/20222023-al-economics-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/70030/gce-advanced-level-2022-home-economics-sinhala-medium-paper.pdf"
+            },
+            "business studies": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/70000/gce-advanced-level-2022-business-studies-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/24091/2022-a-l-marking-scheme/61345/20222023-al-business-studies-marking-scheme-sinhala-medium.pdf"
+            },
+            "accounting": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/69995/gce-advanced-level-2022-accounting-sinhala-medium-paper.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/24091/2022-a-l-marking-scheme/61326/20222023-al-accounting-marking-scheme-sinhala-medium.pdf"
+            }
+        },
+        "science": {
+            "physics": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/69981/gce-advanced-level-2022-physics-sinhala-medium-paper.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/24091/2022-a-l-marking-scheme/61204/20222023-al-physics-marking-scheme-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/69984/gce-advanced-level-2022-chemistry-sinhala-medium-paper.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/24091/2022-a-l-marking-scheme/61220/20222023-al-chemistry-marking-scheme-sinhala-medium.pdf"
+            },
+            "biology": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/69978/gce-advanced-level-2022-biology-sinhala-medium-paper-quick-download.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/24091/2022-a-l-marking-scheme/61213/20222023-al-biology-marking-scheme-sinhala-medium.pdf"
+            },
+            "agricultural science": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/69987/gce-advanced-level-2022-agricultural-science-sinhala-medium-paper.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/24091/2022-a-l-marking-scheme/61333/20222023-al-agricultural-science-marking-scheme-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/70118/2022-a-l-higher-mathematics-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/24091/2022-a-l-marking-scheme/70165/20222023-a-l-engineering-technology-marking-scheme-sinhala-medium.pdf"
+            },
+            "english": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/55005/2022-al-english-past-paper.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/64442/20222023-a-l-general-english-marking-scheme.pdf"
+            },
+            "japanese": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/89713/20222023-al-japanese-paper.pdf"
+            },
+            "french": {
+                "past": "https://pastpapers.wiki/download/27227/2023-2024-a-l/84430/20222023-al-french-paper.pdf"
+            },
+            "tamil": {
+                "past": "https://pastpapers.wiki/download/7820/gce-a-l/79750/2022-al-tamil-language-past-paper-2.pdf"
+            }
+        },
+        "technology": {
+            "sft": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/70009/gce-advanced-level-2022-sft-sinhala-medium-paper.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/27430/20232024-al-marking/72523/20222023-al-sft-marking-scheme-sinhala-medium.pdf"
+            }
+        },
+        "art": {
+            "buddhist civilization": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/54798/2022-al-buddhist-civilization-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/24091/2022-a-l-marking-scheme/61395/20222023-al-buddhist-civilization-marking-scheme-sinhala-medium.pdf"
+            },
+            "dancing": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/70092/2022-al-dancing-bharatha-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/27227/2023-2024-a-l/73728/20222023-al-dancing-marking-scheme-sinhala-medium.pdf"
+            },
+            "art": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/70061/2022-a-l-art-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/24091/2022-a-l-marking-scheme/70174/20222023-a-l-art-marking-scheme-sinhala-medium.pdf"
+            },
+            "drama": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/70098/2022-a-l-drama-and-theatre-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/27430/20232024-al-marking/83271/20222023-al-drama-marking-scheme-sinhala-medium.pdf"
+            },
+            "oriental music": {
+                "past": "https://pastpapers.wiki/download/22285/2022-a-l-past-papers/70149/2022-al-oriental-music-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/24091/2022-a-l-marking-scheme/83879/20222023-al-oriental-music-marking-scheme-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2019": {
+        "language": {
+            "sinhala": {
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59204/2019-a-l-bst-marking-scheme-sinhala-mediumold-syllabus.pdf",
+                "past": "https://pastpapers.wiki/download/23316/cdn/58628/2019-al-geography-past-paper-sinhala-medium-2.pdf"
+            },
+            "japanese": {
+                "marking_scheme": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/59232/2019-al-japanese-marking-schemeold-syllabus.pdf",
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/59230/2019-a-l-japanese-past-paper-old-syllabus.pdf"
+            }
+        },
+        "technology": {
+            "sft": {
+                "past": "https://pastpapers.wiki/download/22920/2019-a-l/56924/2019-al-sft-past-paper-sinhala-mediumold-syllabus.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59128/2019-al-sft-marking-scheme-sinhala-medium-2.pdf"
+            },
+            "et": {
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59168/2019-a-l-et-marking-scheme-sinhala-mediumold-syllabus-2.pdf",
+                "past": "https://pastpapers.wiki/download/23316/cdn/58743/2019-al-et-past-paper-sinhala-mediumold-syllabus-2.pdf"
+            },
+            "ict": {
+                "marking_scheme": "https://pastpapers.wiki/download/22920/2019-a-l/62141/2019-a-l-ict-marking-scheme-sinhala-medium-old-syllabus.pdf",
+                "past": "https://pastpapers.wiki/download/22920/2019-a-l/62089/2019-al-ict-past-paper-sinhala-medium-old-syllabus.pdf"
+            }
+        }
+    },
+    "2021": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/52697/2021-al-biology-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/57889/2021-al-biology-marking-scheme-sinhala-medium-2.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/52726/2021-al-physics-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/57827/2021-al-physics-marking-scheme-sinhala-medium-2.pdf"
+            },
+            "combined maths": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/52706/2021-al-combined-maths-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/57906/2021-al-combined-maths-marking-scheme-sinhala-medium-2.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/52688/2021-al-chemistry-past-paper-sinhala-medium-2.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/57840/2021-al-chemistry-marking-scheme-sinhala-medium-2.pdf"
+            },
+            "agricultural science": {
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/57867/2021-al-agricultural-science-marking-scheme-sinhala-medium-2.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/55133/2021-al-hindu-civilization-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58004/2021-al-agro-technology-marking-scheme-sinhala-medium.pdf"
+            },
+            "english": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/54953/2021-al-english-past-paper.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/59009/2021-al-english-marking-scheme.pdf"
+            },
+            "tamil": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/55410/2021-al-tamil-past-paper.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/59002/2021-a-l-tamil-marking-scheme.pdf"
+            },
+            "japanese": {
+                "past": "https://pastpapers.wiki/download/23316/cdn/58564/2021-al-japanese-past-paper-3.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/59044/2021-a-l-japanese-marking-scheme.pdf"
+            },
+            "french": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/55109/2021-al-french-past-paper.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/59026/2021-al-french-marking-scheme.pdf"
+            }
+        },
+        "commerce": {
+            "accounting": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/52691/2021-al-accounting-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58420/2021-al-accounting-marking-scheme-sinhala-medium.pdf"
+            },
+            "business studies": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/52703/2021-al-business-studies-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58403/2021-a-l-business-studies-marking-scheme-sinhala-medium.pdf"
+            },
+            "economics": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/52721/2021-al-home-economics-past-paper-sinhala-medium-2.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58367/2021-a-l-home-economics-marking-scheme-sinhala-medium.pdf"
+            }
+        },
+        "technology": {
+            "sft": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/57935/2021-al-sft-past-paper-sinhala-medium-2.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58988/2021-al-sft-marking-scheme-sinhala-medium-2.pdf"
+            },
+            "ict": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/52818/2021-al-ict-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58036/2021-a-l-ict-marking-scheme-sinhala-medium.pdf"
+            },
+            "et": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/57803/2021-al-engineering-technologyet-past-paper-sinhala-medium-3.pdf"
+            }
+        },
+        "art": {
+            "art": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/35564/al-art-past-paper-2021-in-sinhala-medium-2.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58892/2021-a-l-art-marking-scheme-sinhala-medium.pdf"
+            },
+            "oriental music": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/55292/2021-al-oriental-music-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58915/2021-a-l-oriental-music-marking-scheme-sinhala-medium.pdf"
+            },
+            "drama": {
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/55102/2021-al-drama-theatre-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58934/2021-a-l-drama-and-theatre-marking-scheme-sinhala-medium.pdf"
+            },
+            "dancing": {
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58903/2021-a-l-dancing-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/14272/2021-a-l-past-papers/55092/2021-al-dancing-bharatha-past-paper-sinhala-medium.pdf"
+            },
+            "buddhist civilization": {
+                "marking_scheme": "https://pastpapers.wiki/download/18376/2021-a-l-markings/58846/2021-al-buddhist-civilization-marking-scheme-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2020": {
+        "language": {
+            "sinhala": {
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59208/2020-a-l-bst-marking-scheme-sinhala-mediumold-syllabus.pdf",
+                "past": "https://pastpapers.wiki/download/23316/cdn/58647/2020-al-geography-past-paper-sinhala-medium.pdf"
+            },
+            "japanese": {
+                "marking_scheme": "https://pastpapers.wiki/download/10404/2020-marking-a-l/59235/2020-al-japanese-marking-scheme.pdf",
+                "past": "https://pastpapers.wiki/download/23316/cdn/58561/2020-a-l-japanese-past-paper.pdf"
+            }
+        },
+        "science": {
+            "biology": {
+                "marking_scheme": "https://pastpapers.wiki/download/10405/sinhala/19955/2020-a-l-biology-marking-scheme-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/7820/gce-a-l/28816/general-certificate-of-education-advanced-level-examination-2020-august-new-syllabus-physics.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/10405/sinhala/19925/2020-a-l-physics-marking-scheme-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "marking_scheme": "https://pastpapers.wiki/download/10405/sinhala/19940/2020-a-l-chemistry-marking-scheme-sinhala-medium.pdf"
+            }
+        },
+        "commerce": {
+            "economics": {
+                "marking_scheme": "https://pastpapers.wiki/download/10405/sinhala/19844/2020-a-l-economics-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/7820/gce-a-l/30515/general-certificate-of-education-advanced-level-examination-2020-august-new-syllabus-economics.pdf"
+            },
+            "accounting": {
+                "marking_scheme": "https://pastpapers.wiki/download/10405/sinhala/20119/2020-a-l-accounting-marking-scheme-sinhala-medium.pdf"
+            }
+        },
+        "technology": {
+            "sft": {
+                "past": "https://pastpapers.wiki/download/22928/2020-a-l/56866/2020-a-l-sft-past-paper-sinhala-medium.pdf"
+            },
+            "et": {
+                "past": "https://pastpapers.wiki/download/23316/cdn/58752/2020-al-et-past-paper-sinhala-medium-2.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59174/2020-a-l-et-marking-scheme-sinhala-mediumold-syllabus.pdf"
+            },
+            "ict": {
+                "past": "https://pastpapers.wiki/download/22928/2020-a-l/62093/2020-al-ict-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/10404/2020-marking-a-l/62151/2020-a-l-ict-marking-scheme-sinhala-medium-old-syllabus.pdf"
+            }
+        },
+        "art": {
+            "art": {
+                "marking_scheme": "https://pastpapers.wiki/download/10405/sinhala/20135/2020-a-l-art-marking-scheme-sinhala-medium.pdf"
+            },
+            "dancing": {
+                "marking_scheme": "https://pastpapers.wiki/download/10405/sinhala/20159/2020-a-l-dancing-marking-scheme-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2018": {
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/22915/2018-a-l/60045/2018-a-l-history-of-modern-world-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/22700/2017-a-l/60372/2018-al-history-of-europe-marking-scheme-sinhala-medium.pdf"
+            },
+            "japanese": {
+                "past": "https://pastpapers.wiki/download/23316/cdn/58555/2018-a-l-japanese-past-paper-2.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59076/2018-al-japanese-marking-scheme-2.pdf"
+            }
+        },
+        "technology": {
+            "sft": {
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59130/2018-a-l-sft-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/22915/2018-a-l/56858/2018-al-sft-past-paper-sinhala-medium.pdf"
+            },
+            "et": {
+                "past": "https://pastpapers.wiki/download/23316/cdn/58729/2018-al-et-past-paper-sinhala-medium-2.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59158/2018-al-et-marking-scheme-sinhala-medium.pdf"
+            },
+            "ict": {
+                "marking_scheme": "https://pastpapers.wiki/download/22915/2018-a-l/62131/2018-a-l-ict-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/22915/2018-a-l/62081/2018-a-l-ict-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2017": {
+        "science": {
+            "biology": {
+                "marking_scheme": "https://pastpapers.wiki/download/7820/gce-a-l/28169/advanced-level-biology-2017-marking-scheme_repaired.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/22700/2017-a-l/59992/2017-a-l-history-of-modern-world-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/22700/2017-a-l/60347/2017-a-l-history-of-europe-marking-scheme-sinhala-medium.pdf"
+            },
+            "japanese": {
+                "past": "https://pastpapers.wiki/download/23316/cdn/58568/2017-al-japanese-past-paper.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59072/2017-al-japanese-marking-scheme-2.pdf"
+            }
+        },
+        "technology": {
+            "sft": {
+                "past": "https://pastpapers.wiki/download/22700/2017-a-l/56854/2017-al-sft-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59124/2017-al-sft-marking-scheme-sinhala-medium-2.pdf"
+            },
+            "et": {
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59154/2017-a-l-et-marking-scheme-sinhala-medium-2.pdf",
+                "past": "https://pastpapers.wiki/download/23316/cdn/58723/2017-al-et-past-paper-sinhala-medium-2.pdf"
+            },
+            "ict": {
+                "past": "https://pastpapers.wiki/download/22700/2017-a-l/62077/2017-a-l-ict-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/22700/2017-a-l/62126/2017-al-ict-marking-scheme-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2016": {
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/22697/2016-a-l/59934/2016-al-history-of-modern-world-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/22697/2016-a-l/55643/2016-al-git-marking-scheme-sinhala-medium.pdf"
+            }
+        },
+        "science": {
+            "biology": {
+                "marking_scheme": "https://pastpapers.wiki/download/7820/gce-a-l/28164/advanced-level-biology-2016-marking-scheme_repaired.pdf"
+            }
+        },
+        "technology": {
+            "sft": {
+                "past": "https://pastpapers.wiki/download/22697/2016-a-l/56850/2016-al-sft-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59139/2016-a-l-sft-marking-scheme-sinhala-medium.pdf"
+            },
+            "et": {
+                "past": "https://pastpapers.wiki/download/23316/cdn/58717/2016-a-l-et-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59149/2016-a-l-et-marking-scheme-sinhala-medium.pdf"
+            },
+            "ict": {
+                "past": "https://pastpapers.wiki/download/22697/2016-a-l/62073/2016-al-ict-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/22697/2016-a-l/62121/2016-a-l-ict-marking-scheme-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2015": {
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/23316/cdn/58763/2015-a-l-bst-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59180/2015-al-bst-marking-scheme-sinhala-medium-2.pdf"
+            },
+            "japanese": {
+                "past": "https://pastpapers.wiki/download/23316/cdn/59070/2015-al-japanese-past-paper-2.pdf"
+            }
+        },
+        "science": {
+            "biology": {
+                "marking_scheme": "https://pastpapers.wiki/download/7820/gce-a-l/28165/advanced-level-biology-2015-marking-scheme_repaired.pdf"
+            }
+        },
+        "technology": {
+            "sft": {
+                "past": "https://pastpapers.wiki/download/22694/2015-a-l/56846/2015-al-sft-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59114/2015-al-sft-marking-scheme-sinhala-medium-2.pdf"
+            },
+            "et": {
+                "marking_scheme": "https://pastpapers.wiki/download/23316/cdn/59143/2015-al-et-marking-scheme-sinhala-medium-2.pdf",
+                "past": "https://pastpapers.wiki/download/23316/cdn/58711/2015-al-et-past-paper-sinhala-medium-2.pdf"
+            },
+            "ict": {
+                "past": "https://pastpapers.wiki/download/22694/2015-a-l/62069/2015-al-ict-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2014": {
+        "science": {
+            "biology": {
+                "marking_scheme": "https://pastpapers.wiki/download/7820/gce-a-l/28166/advanced-level-biology-2014-marking-scheme_repaired.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/22691/2014-a-l/61789/2014-a-l-combined-mathematics-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/7820/gce-a-l/81138/2014-al-git-marking-scheme-sinhala-medium.pdf"
+            }
+        },
+        "technology": {
+            "ict": {
+                "past": "https://pastpapers.wiki/download/22691/2014-a-l/62065/2014-al-ict-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/22691/2014-a-l/62114/2014-al-ict-marking-scheme-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2013": {
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/22703/git/86811/git-answer-scheme-english-sinhala-2013-2023-19-35.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/22688/2013-a-l/60256/2013-a-l-history-of-sri-lanka-marking-scheme-sinhala-medium.pdf"
+            }
+        },
+        "science": {
+            "biology": {
+                "marking_scheme": "https://pastpapers.wiki/download/7820/gce-a-l/28163/advanced-level-biology-2013-marking-scheme_repaired.pdf"
+            }
+        },
+        "technology": {
+            "ict": {
+                "marking_scheme": "https://pastpapers.wiki/download/22688/2013-a-l/62109/2013-al-ict-marking-scheme-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2012": {
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/22685/2012-a-l/59883/2012-al-history-of-sri-lanka-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/22685/2012-a-l/60246/2012-a-l-history-of-sri-lanka-marking-scheme-sinhala-medium.pdf"
+            }
+        },
+        "technology": {
+            "ict": {
+                "past": "https://pastpapers.wiki/download/22685/2012-a-l/62058/2012-al-ict-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/22685/2012-a-l/62104/2012-al-ict-marking-scheme-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2011": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/7820/gce-a-l/28271/2011-biology.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "marking_scheme": "https://pastpapers.wiki/download/23803/2011-a-l/60236/2011-a-l-history-of-india-marking-scheme-sinhala-medium.pdf"
+            }
+        },
+        "technology": {
+            "ict": {
+                "past": "https://pastpapers.wiki/download/23803/2011-a-l/62054/2011-al-ict-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/23803/2011-a-l/62099/2011-al-ict-marking-scheme-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2009": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/23792/2009-a-l/61547/2009-al-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/23792/2009-a-l/61662/2009-al-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/23792/2009-a-l/62310/2009-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "marking_scheme": "https://pastpapers.wiki/download/23792/2009-a-l/60216/2009-al-history-of-india-marking-scheme-sinhala-medium.pdf",
+                "past": "https://pastpapers.wiki/download/23792/2009-a-l/61780/2009-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2010": {
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/12055/2010-a-l/59873/2010-al-history-of-sri-lanka-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/12055/2010-a-l/60231/2010-a-l-history-of-sri-lanka-marking-scheme-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2007": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24271/2007-a-l/61539/2007-a-l-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24271/2007-a-l/61654/2007-al-chemistry-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/7820/gce-a-l/81157/2007-al-git-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2005": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24261/2005-a-l/61531/2005-a-l-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24261/2005-a-l/61646/2005-al-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24261/2005-a-l/62294/2005-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24261/2005-a-l/61763/2005-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2004": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24260/2004-a-l/61528/2004-a-l-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24260/2004-a-l/61642/2004-a-l-chemistry-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24260/2004-a-l/61759/2004-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2006": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24266/2006-a-l/61535/2006-a-l-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24266/2006-a-l/61650/2006-al-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24266/2006-a-l/62298/2006-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24266/2006-a-l/61767/2006-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "1998": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24233/1998-a-l/61509/1998-a-l-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24233/1998-a-l/61617/1998-al-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24233/1998-a-l/62274/1998-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24233/1998-a-l/61732/1998-a-l-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2008": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/23783/2008-a-l/61543/2008-al-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/23783/2008-a-l/61658/2008-a-l-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/23783/2008-a-l/62306/2008-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/23783/2008-a-l/61776/2008-al-combined-mathematics-past-paper-sinhala-medium.pdf",
+                "marking_scheme": "https://pastpapers.wiki/download/23783/2008-a-l/60208/2008-a-l-history-of-sri-lanka-marking-scheme-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2002": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24251/2002-al/61522/2002-al-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24251/2002-al/61634/2002-al-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24251/2002-al/62286/2002-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24251/2002-al/61751/2002-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2001": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24249/2001-al/61518/2001-al-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24249/2001-al/61630/2001-al-chemistry-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24249/2001-al/61747/2001-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "1999": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24239/1999-a-l/61513/1999-a-l-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24239/1999-a-l/61621/1999-al-chemistry-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24239/1999-a-l/61736/1999-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "1997": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24227/1997-a-l/61505/1997-a-l-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24227/1997-a-l/61613/1997-a-l-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24227/1997-a-l/62270/1997-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24227/1997-a-l/61727/1997-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "1995": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24215/1995-a-l/61497/1995-a-l-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24215/1995-a-l/61605/1995-al-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24215/1995-a-l/62262/1995-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24215/1995-a-l/61719/1995-a-l-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "1993": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24203/1993-a-l/61489/1993-a-l-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24203/1993-a-l/61597/1993-al-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24203/1993-a-l/62254/1993-a-l-physics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "1992": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24197/1992-a-l/61485/1992-al-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24197/1992-a-l/61593/1992-al-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24197/1992-a-l/62250/1992-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24197/1992-a-l/61711/1992-a-l-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "1996": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24221/1996-a-l-past-paper/61501/1996-a-l-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24221/1996-a-l-past-paper/61609/1996-al-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24221/1996-a-l-past-paper/62266/1996-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24221/1996-a-l-past-paper/61723/1996-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "1991": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24191/1991-a-l/61481/1991-al-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24191/1991-a-l/61589/1991-a-l-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24185/1990-a-l/62246/1991-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24191/1991-a-l/61707/1991-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "1994": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24209/1994-a-l/61493/1994-a-l-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24209/1994-a-l/61601/1994-al-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24209/1994-a-l/62258/1994-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24209/1994-a-l/61715/1994-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "1990": {
+        "science": {
+            "biology": {
+                "past": "https://pastpapers.wiki/download/24185/1990-a-l/61477/1990-al-biology-past-paper-sinhala-medium.pdf"
+            },
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24185/1990-a-l/61585/1990-a-l-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24185/1990-a-l/62241/1990-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24185/1990-a-l/61702/1990-a-l-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2003": {
+        "science": {
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24337/2003-al/61638/2003-al-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24337/2003-al/62290/2003-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24337/2003-al/61755/2003-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    },
+    "2000": {
+        "science": {
+            "chemistry": {
+                "past": "https://pastpapers.wiki/download/24324/2000-al/61626/2000-al-chemistry-past-paper-sinhala-medium.pdf"
+            },
+            "physics": {
+                "past": "https://pastpapers.wiki/download/24324/2000-al/62282/2000-al-physics-past-paper-sinhala-medium.pdf"
+            }
+        },
+        "language": {
+            "sinhala": {
+                "past": "https://pastpapers.wiki/download/24324/2000-al/61742/2000-al-combined-mathematics-past-paper-sinhala-medium.pdf"
+            }
+        }
+    }
+}
